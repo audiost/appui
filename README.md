@@ -2,7 +2,7 @@
 
 <img src="assets/widget_bar.png" alt="AppUI" width="644">
 
-![AppUI](https://audiost.github.io/appui/) is a cross-platform C++ UI library for developing desktop 
+[AppUI](https://audiost.github.io/appui/) is a cross-platform C++ UI library for developing desktop 
 applications on Windows, Linux, and macOS.
 
 ## Overview
@@ -34,11 +34,11 @@ predictable RAII memory management with minimal external dependencies.
 * **Build System:** CMake 3.16 or newer
 * **Windows:** Visual Studio 2019 or VS Build Tools
 * **macOS:** XCode or Xcode Build Tools
-* **Linux:** libwayland-dev libxkbcommon-dev xorg-dev
+* **Linux:** Packages: libwayland-dev, libxkbcommon-dev, xorg-dev
 
 ## Building and Documentation
 
 For detailed build instructions, API references, and integration guides, please visit 
-the official documentation at ![AppUI  Site](https://audiost.github.io/appui/).
+the official documentation at [AppUI Web Site](https://audiost.github.io/appui/).
 
 
