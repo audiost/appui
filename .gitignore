@@ -5,3 +5,4 @@ build*/
 *.user
 .qtc_clangd/
 .cache/
+*.sh
