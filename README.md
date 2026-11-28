@@ -1,4 +1,4 @@
-# <img src="assets/logo.svg" height="32" align="middle"> AppUI
+# AppUI
 
 <img src="assets/widget_bar.png" alt="AppUI" width="644">
 
