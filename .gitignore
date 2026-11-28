@@ -1,0 +1,7 @@
+.cxx
+*.json
+.qtcreator/
+build*/
+*.user
+.qtc_clangd/
+.cache/
