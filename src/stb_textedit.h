@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2025 AudioST. Dual-licensed under GNU LGPL v3.0 or AppUI Commercial License.
+ * Copyright (c) 2025 CoreSF. Dual-licensed under GNU LGPL v3.0 or AppUI Commercial License.
  */
 
 // stb_textedit.h - v1.14  - domain - Sean Barrett
