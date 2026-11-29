@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['editor_0',['Editor',['../theme.html#autotoc_md144',1,'Scheme Editor'],['../tools.html#autotoc_md145',1,'Scheme Editor'],['../examples.html#autotoc_md154',1,'Scheme Editor']]],
+  ['editwidth_1',['editWidth',['../classui_1_1SpinBox.html#aa83c2f8774a06d3945b64390607ade94',1,'ui::SpinBox']]],
+  ['ellipse_2',['ellipse',['../classui_1_1Graphics.html#aaf02a4898163062fa420e5cd10772412',1,'ui::Graphics']]],
+  ['emplace_3',['emplace',['../classui_1_1VectorModel.html#aa9de829986a6d91e721d03c715002658',1,'ui::VectorModel']]],
+  ['emplace_5fback_4',['emplace_back',['../classui_1_1VectorModel.html#ac294eba73765b9a72a7399d64e8ecd9a',1,'ui::VectorModel']]],
+  ['empty_5',['empty',['../structui_1_1Color.html#a3f37b042a1e7cd4bd38fc564de81f0da',1,'ui::Color::empty()'],['../structui_1_1Size.html#a644718bb2fb240de962dc3c9a1fdf0dc',1,'ui::Size::empty()'],['../structui_1_1Rect.html#a3f37b042a1e7cd4bd38fc564de81f0da',1,'ui::Rect::empty()'],['../classui_1_1Bitmap.html#a3f37b042a1e7cd4bd38fc564de81f0da',1,'ui::Bitmap::empty()'],['../structui_1_1Icon.html#a644718bb2fb240de962dc3c9a1fdf0dc',1,'ui::Icon::empty()'],['../classui_1_1Selection.html#a644718bb2fb240de962dc3c9a1fdf0dc',1,'ui::Selection::empty()'],['../classui_1_1ListBase.html#a644718bb2fb240de962dc3c9a1fdf0dc',1,'ui::ListBase::empty()'],['../classui_1_1VectorModel.html#a644718bb2fb240de962dc3c9a1fdf0dc',1,'ui::VectorModel::empty()'],['../structui_1_1BinRes.html#a644718bb2fb240de962dc3c9a1fdf0dc',1,'ui::BinRes::empty()'],['../classui_1_1TextEdit.html#a644718bb2fb240de962dc3c9a1fdf0dc',1,'ui::TextEdit::empty()'],['../classui_1_1MTextEdit.html#a644718bb2fb240de962dc3c9a1fdf0dc',1,'ui::MTextEdit::empty()'],['../classui_1_1FindResult.html#a3f37b042a1e7cd4bd38fc564de81f0da',1,'ui::FindResult::empty()']]],
+  ['enabled_6',['enabled',['../classui_1_1MenuItem.html#a9c4f4444e4dd100328394dc55c6ef014',1,'ui::MenuItem::enabled(bool enabled)'],['../classui_1_1MenuItem.html#acafb7271189f6d844921794d61cd608a',1,'ui::MenuItem::enabled()'],['../classui_1_1Widget.html#af5a8385102f8f8dd6c5957eac08b04c2',1,'ui::Widget::enabled() const'],['../classui_1_1Widget.html#ad5167f8e36e1ac65c9d72263b07d523e',1,'ui::Widget::enabled(bool enabled)'],['../classui_1_1CustomWidget.html#af5a8385102f8f8dd6c5957eac08b04c2',1,'ui::CustomWidget::enabled() const'],['../classui_1_1CustomWidget.html#a230cc8fe842d7f8465c8384ff3c3bde0',1,'ui::CustomWidget::enabled(bool enabled)']]],
+  ['enabledefault_7',['enableDefault',['../classui_1_1IntValidator.html#a1c05c924165262123068c2da646a8659',1,'ui::IntValidator::enableDefault()'],['../classui_1_1DoubleValidator.html#a180df1732e6b172e8c413bd07c2482c4',1,'ui::DoubleValidator::enableDefault()']]],
+  ['end_8',['end',['../namespaceui.html#a5e56230dd4075ef4564edea7f36c4f59',1,'ui::DragEvent::end'],['../structui_1_1LineSegment.html#a5e56230dd4075ef4564edea7f36c4f59',1,'ui::LineSegment::end']]],
+  ['endpos_9',['endPos',['../structutf_1_1FindResult.html#abcb62a1df29846331b54e7ccf5605131',1,'utf::FindResult']]],
+  ['ends_5fwith_10',['ends_with',['../namespaceutf.html#a9d1351a5ff9cd6a3bd03cb3013b2fb78',1,'utf']]],
+  ['ends_5fwith_5fnocase_11',['ends_with_nocase',['../namespaceutf.html#aace228730328fdcbbff177a4fbd8896e',1,'utf']]],
+  ['equal_12',['equal',['../namespaceutf.html#adab55371d11608901da7bd4a014dcaae',1,'utf']]],
+  ['equal_5fnocase_13',['equal_nocase',['../namespaceutf.html#ac1f694f218f90fb375df7d5d0cf70e63',1,'utf']]],
+  ['erase_14',['erase',['../classui_1_1VectorModel.html#ab4df26d068cb5b11926e059ccb2bb11a',1,'ui::VectorModel']]],
+  ['error_15',['error',['../classui_1_1Validator.html#a8df7a0b9032ab3574a08a2dba4493476',1,'ui::Validator::error()'],['../classui_1_1IntValidator.html#af92b2f24284ac728cce41bbcca071685',1,'ui::IntValidator::error()'],['../classui_1_1DoubleValidator.html#af4f75d62227bb5e904643044653802bc',1,'ui::DoubleValidator::error()'],['../classui_1_1StringValidator.html#a497544f4753eda67d99034795e344099',1,'ui::StringValidator::error()'],['../classui_1_1RegexValidator.html#a0d433e60a44ec1f6d55c45d731b4706e',1,'ui::RegexValidator::error()']]],
+  ['errorcolor_16',['errorColor',['../structui_1_1Scheme.html#aa14f3e0bf840bb46c1e8c8f80119dc96',1,'ui::Scheme::errorColor'],['../structui_1_1TextEditStyle.html#aa14f3e0bf840bb46c1e8c8f80119dc96',1,'ui::TextEditStyle::errorColor']]],
+  ['events_17',['Events',['../guides.html#autotoc_md19',1,'App State and Widget Events'],['../guides.html#autotoc_md33',1,'Events'],['../firstapp.html#autotoc_md8',1,'Handling Events']]],
+  ['examples_18',['Examples',['../examples.html',1,'Examples'],['../examples.html#autotoc_md153',1,'Examples']]],
+  ['expand_19',['Expand',['../structui_1_1Dim.html#aa14c6410011db24af6dae916fc351912',1,'ui::Dim']]],
+  ['expand_20',['expand',['../classui_1_1CustomWidget.html#a746d37d23863ec069adcfbb39dc4c9ac',1,'ui::CustomWidget']]],
+  ['expandheight_21',['expandHeight',['../classui_1_1CustomWidget.html#aa38dccfd50efcc0d63c6de62f9cbb1f3',1,'ui::CustomWidget']]],
+  ['expanding_20widgets_22',['Expanding Widgets',['../layouts.html#autotoc_md93',1,'']]],
+  ['expandwidth_23',['expandWidth',['../classui_1_1CustomWidget.html#aef34213b9bd99416dd1234153a287a7e',1,'ui::CustomWidget']]],
+  ['expansion_24',['Limiting Widget Expansion',['../layouts.html#autotoc_md95',1,'']]]
+];

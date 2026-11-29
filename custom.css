@@ -1,0 +1,49 @@
+.image img {
+	max-width: 100%;
+}
+
+pre a {
+	display: inline-block;
+	margin-bottom: 8px;
+}
+
+pre .el {
+	background: #e5f0ff;
+	padding-left: 8px;
+	padding-right: 8px;
+	border-radius: 4px;
+}
+
+dl.remark {
+  background: #ecf4eb;
+  border-left: 8px solid #0d901b;
+  color: black;
+}
+
+dl.remark dt {
+  color: #0d901b;
+}
+
+/* text size */
+
+/* Main content, left sidebar (#nav-tree), and right sidebar (#page-nav / div.toc) */
+body, table, div, p, dl,
+#nav-tree .label,
+#page-nav li,
+#page-nav a,
+div.toc li,
+div.toc h3 {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Prevent left sidebar tree rows from clipping taller 1rem text */
+#nav-tree .item {
+    height: auto;
+    line-height: 1.6;
+}
+
+/* Code blocks and inline code */
+div.line, code, pre {
+    font-size: 0.85rem;
+}

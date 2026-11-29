@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['handled_0',['handled',['../structui_1_1MouseEvent.html#a790757affd6e49beeac13e027d6ae7bf',1,'ui::MouseEvent::handled()'],['../structui_1_1KeyEvent.html#a790757affd6e49beeac13e027d6ae7bf',1,'ui::KeyEvent::handled()']]],
+  ['handlewidth_1',['handleWidth',['../classui_1_1SplitView.html#a761ef352df10a9ed50a6a4de4414dd5d',1,'ui::SplitView']]],
+  ['hasdefaultvalue_2',['hasDefaultValue',['../structui_1_1ValidationResult.html#a1365548169b00d67b87982bc759decd3',1,'ui::ValidationResult']]],
+  ['hasmodel_3',['hasModel',['../classui_1_1TableModelAdapter.html#ab13264b2535aeb88ec1db230154af943',1,'ui::TableModelAdapter']]],
+  ['hasselected_4',['hasSelected',['../classui_1_1ToggleBox.html#ac1bc8a434a136a9c701f76623dec5f9f',1,'ui::ToggleBox::hasSelected()'],['../classui_1_1ComboBox.html#ac1bc8a434a136a9c701f76623dec5f9f',1,'ui::ComboBox::hasSelected()'],['../classui_1_1ListBase.html#a83f24d5ad6e7f75c69405873d0a1d0ba',1,'ui::ListBase::hasSelected()']]],
+  ['header_5',['header',['../classui_1_1CustomList.html#a1021486e5ea714690dbaca4d7610c345',1,'ui::CustomList::header()'],['../classui_1_1TableView.html#ad305996800aa2d818ec64f984b1e6bcf',1,'ui::TableView::header()']]],
+  ['headerdividercolor_6',['headerDividerColor',['../classui_1_1CustomList.html#af9a2d6dc254075dc71d83d01e4c634e6',1,'ui::CustomList']]],
+  ['headerdividerwidth_7',['headerDividerWidth',['../classui_1_1CustomList.html#a5a2579e0de9c89cb290ad20e9d1b8c2c',1,'ui::CustomList']]],
+  ['height_8',['height',['../classui_1_1FileDialog.html#a8b6cc28a7610906b760c15b524c26082',1,'ui::FileDialog::height()'],['../structui_1_1Rect.html#a5c26cc15666375dad64420325123d31b',1,'ui::Rect::height()'],['../classui_1_1Widget.html#a2252115129077051f2c0069e20178ecd',1,'ui::Widget::height(Dim height)'],['../classui_1_1Widget.html#aa002efcf94fceb2ae26dc8a146105dbe',1,'ui::Widget::height() const'],['../classui_1_1CustomWidget.html#aa002efcf94fceb2ae26dc8a146105dbe',1,'ui::CustomWidget::height() const'],['../classui_1_1CustomWidget.html#ae4449c490623542fd32abcd8e05bffe7',1,'ui::CustomWidget::height(Dim height)']]],
+  ['hidden_9',['hidden',['../classui_1_1Widget.html#a5af5737ee4ee4f553f1470d99cf1f765',1,'ui::Widget']]],
+  ['hide_10',['hide',['../classui_1_1Window.html#ade42eb4da4eb77db85a8d1e4b92e7be4',1,'ui::Window']]],
+  ['hidecancelbutton_11',['hideCancelButton',['../classui_1_1ProgressDialog.html#ab439c227a50189093952c213be6729ad',1,'ui::ProgressDialog']]],
+  ['hidepopup_12',['hidePopup',['../classui_1_1AppWindow.html#aaf835d96829ad20e64c5a8c001623801',1,'ui::AppWindow::hidePopup()'],['../classui_1_1Widget.html#a703302b2eb2c5968222350b94ce6cd51',1,'ui::Widget::hidePopup()'],['../classui_1_1Window.html#a1191db98dc5338f20cb29ff87db27268',1,'ui::Window::hidePopup()']]],
+  ['hint_13',['hint',['../classui_1_1TextEdit.html#a86caa0a240920ba57bf54c3fe45c7a6c',1,'ui::TextEdit']]],
+  ['homedirectory_14',['homeDirectory',['../namespaceui.html#ac5448e31a78b81a86488e29b12c5b5dc',1,'ui']]],
+  ['horizontalalign_15',['horizontalAlign',['../classui_1_1Widget.html#a07e25bbca1517cce031d0335d4e299d8',1,'ui::Widget::horizontalAlign() const'],['../classui_1_1Widget.html#a4f9bf717513c54856a30d406566c2a92',1,'ui::Widget::horizontalAlign(HAlign align)'],['../classui_1_1CustomWidget.html#a07e25bbca1517cce031d0335d4e299d8',1,'ui::CustomWidget::horizontalAlign() const'],['../classui_1_1CustomWidget.html#a830d97dc8a74c5e987d08baa79960286',1,'ui::CustomWidget::horizontalAlign(HAlign align)']]],
+  ['horizontalspace_16',['horizontalSpace',['../structui_1_1Offset.html#a7cbe1599c9e5375c24676e523e7961de',1,'ui::Offset']]],
+  ['hoveredbrush_17',['hoveredBrush',['../classui_1_1Button.html#a42d9df063b3b6c80225f32cbb3740dd8',1,'ui::Button::hoveredBrush()'],['../classui_1_1ToggleButton.html#a25995321915bfb90173b39ade4431886',1,'ui::ToggleButton::hoveredBrush()'],['../classui_1_1CheckBox.html#ab726cb9482e64f4fec85ce08ac1b20de',1,'ui::CheckBox::hoveredBrush()'],['../classui_1_1Knob.html#a4e702926d1ef83e33e52f59ed6209d9d',1,'ui::Knob::hoveredBrush()'],['../classui_1_1CustomList.html#a869a3e4f2eb14b1c02c479f468f2ff50',1,'ui::CustomList::hoveredBrush()'],['../classui_1_1Slider.html#ae86cad8d604d9e177c5a851fbdae0102',1,'ui::Slider::hoveredBrush()'],['../classui_1_1Switch.html#a58ec54fdd60c4d41cbc33ef796800ba0',1,'ui::Switch::hoveredBrush()'],['../classui_1_1TableColumn.html#ae9e3b75004fe903e6f9d717853d8c18f',1,'ui::TableColumn::hoveredBrush()']]],
+  ['hoveredcolor_18',['hoveredColor',['../classui_1_1Widget.html#afe9a065315414ba8dc61b2bc0957dc54',1,'ui::Widget']]]
+];
