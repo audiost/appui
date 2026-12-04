@@ -2,8 +2,13 @@
 
 <img src="assets/widget_bar.png" alt="AppUI" width="644">
 
-[AppUI](https://coresf.github.io/appui/) is a cross-platform C++ UI library for developing desktop 
+AppUI is a cross-platform C++ UI library for developing desktop 
 applications on Windows, Linux, and macOS.
+
+[Documentation](https://coresf.github.io/appui/)
+[Compiling](https://coresf.github.io/appui/building.html)
+[Examples](https://coresf.github.io/appui/examples.html)
+[Tools](https://coresf.github.io/appui/tools.html)
 
 ## Overview
 
