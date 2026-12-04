@@ -5,11 +5,10 @@
 AppUI is a cross-platform C++ UI library for developing desktop 
 applications on Windows, Linux, and macOS.
 
-<p>
 [Documentation](https://coresf.github.io/appui/) | [Compiling](https://coresf.github.io/appui/building.html) |
  [Examples](https://coresf.github.io/appui/examples.html) | 
  [Tools](https://coresf.github.io/appui/tools.html)
-</p>
+
 
 ## Overview
 
